@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sera ya Faragha · Mawaridi ya Sala</title>
+  <meta name="description" content="Sera ya faragha ya app ya Mawaridi ya Sala, iliyotengenezwa na MegaSoftware Company Limited, Tanzania.">
+  <meta name="theme-color" content="#0f1b3d">
+  <style>
+    :root {
+      --bg: #f6f7fb; --card: #ffffff; --text: #1b2238; --muted: #5b6480;
+      --accent: #2f5bd3; --rose: #c2477a; --line: #e3e6ef;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1020; --card: #141a2e; --text: #e8ebf5; --muted: #9aa3bf;
+        --accent: #7ea2ff; --rose: #f08cb5; --line: #262e48;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    header {
+      background: linear-gradient(135deg, #1d3a8a, #6a2c70);
+      color: #fff; padding: 48px 20px 40px; text-align: center;
+    }
+    header h1 { margin: 0 0 6px; font-size: 1.9rem; font-weight: 600; }
+    header p { margin: 0; opacity: .85; }
+    .lang { margin-top: 18px; display: inline-flex; gap: 8px; }
+    .lang a {
+      color: #fff; text-decoration: none; padding: 6px 14px; border-radius: 999px;
+      border: 1px solid rgba(255,255,255,.45); font-size: .9rem;
+    }
+    .lang a:hover { background: rgba(255,255,255,.15); }
+    main { max-width: 760px; margin: -24px auto 48px; padding: 0 16px; }
+    section.card {
+      background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+      padding: 28px 28px 20px; margin-bottom: 24px;
+    }
+    h2 { margin: 0 0 4px; font-size: 1.35rem; }
+    .date { color: var(--muted); font-size: .9rem; margin: 0 0 18px; }
+    h3 { margin: 24px 0 6px; font-size: 1.05rem; color: var(--accent); }
+    ul { padding-left: 22px; margin: 6px 0; }
+    li { margin: 4px 0; }
+    .highlight {
+      border-left: 4px solid var(--rose); background: color-mix(in srgb, var(--rose) 8%, transparent);
+      padding: 12px 16px; border-radius: 8px; margin: 12px 0;
+    }
+    a { color: var(--accent); }
+    footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 16px 40px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Mawaridi ya Sala</h1>
+    <p>Sera ya Faragha · Privacy Policy</p>
+    <nav class="lang">
+      <a href="#sw">Kiswahili</a>
+      <a href="#en">English</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card" id="sw" lang="sw">
+      <h2>Sera ya Faragha</h2>
+      <p class="date">Inaanza kutumika: 5 Desemba 2026</p>
+
+      <p>Sera hii inaeleza jinsi app ya <strong>Mawaridi ya Sala</strong> ("app") inavyoshughulikia
+      taarifa zako. App imetengenezwa na kuchapishwa na <strong>MegaSoftware Company Limited</strong>,
+      Tanzania ("sisi").</p>
+
+      <div class="highlight">
+        <strong>Kwa ufupi:</strong> app haikusanyi, haihifadhi kwenye seva, wala haishiriki taarifa zako
+        binafsi. Inafanya kazi bila mtandao, na kila unachobadilisha kinabaki kwenye simu yako tu.
+      </div>
+
+      <h3>1. Taarifa tunazokusanya</h3>
+      <p>Hatukusanyi taarifa zozote binafsi. App haina akaunti, usajili wala kuingia (login), na
+      haiombi jina, email, namba ya simu, mahali ulipo, picha, mawasiliano wala taarifa nyingine yoyote
+      inayokutambulisha.</p>
+
+      <h3>2. Taarifa zinazobaki kwenye simu yako</h3>
+      <p>Ili ikurahisishie kusoma, app huhifadhi vitu vifuatavyo <em>ndani ya simu yako tu</em>:</p>
+      <ul>
+        <li>Mandhari uliyochagua (mwanga, giza au ya mfumo)</li>
+        <li>Ukubwa wa maandishi</li>
+        <li>Kurasa ulizosoma hivi karibuni (hadi 20)</li>
+        <li>Vikumbusho vya sala ulivyowasha au kuzima</li>
+      </ul>
+      <p>Taarifa hizi hazitumwi kwetu wala kwa mtu mwingine yeyote. Unaweza kuzifuta wakati wowote
+      kupitia Mipangilio ndani ya app, au kwa kufuta app (uninstall).</p>
+
+      <h3>3. Arifa (notifications)</h3>
+      <p>App inaweza kukuomba ruhusa ya kuonyesha arifa ili kukukumbusha nyakati za sala. Vikumbusho
+      hivi hupangwa na simu yako yenyewe, bila mtandao. Ruhusa ya "kuanza simu inapowashwa"
+      (RECEIVE_BOOT_COMPLETED) hutumika tu kupanga upya vikumbusho baada ya simu kuzimwa na kuwashwa.
+      Unaweza kuzima arifa wakati wowote ndani ya app au kwenye mipangilio ya simu.</p>
+
+      <h3>4. Mtandao, matangazo na huduma za watu wengine</h3>
+      <ul>
+        <li>App haitumii mtandao (internet).</li>
+        <li>Haina matangazo.</li>
+        <li>Haitumii huduma za takwimu (analytics), ufuatiliaji (tracking) wala SDK za matangazo.</li>
+        <li>Haiuzi wala kushiriki taarifa yoyote na watu wengine.</li>
+      </ul>
+
+      <h3>5. Watoto</h3>
+      <p>App haikusanyi taarifa za mtu yeyote, wakiwemo watoto.</p>
+
+      <h3>6. Usalama</h3>
+      <p>Kwa kuwa hakuna taarifa zinazotoka kwenye simu yako, hakuna taarifa zako zinazohifadhiwa
+      kwenye seva zetu. Usalama wa taarifa zilizo ndani ya simu unategemea ulinzi wa simu yako yenyewe.</p>
+
+      <h3>7. Mabadiliko ya sera hii</h3>
+      <p>Tukibadilisha sera hii, toleo jipya litawekwa kwenye ukurasa huu pamoja na tarehe mpya
+      ya kuanza kutumika.</p>
+
+      <h3>8. Wasiliana nasi</h3>
+      <p><strong>MegaSoftware Company Limited</strong><br>
+      Tanzania<br>
+      Email: <a href="mailto:divinebreath807@gmail.com">divinebreath807@gmail.com</a><br>
+      Tovuti: <a href="https://megasoftwaretz.vercel.app/">megasoftwaretz.vercel.app</a></p>
+    </section>
+
+    <section class="card" id="en" lang="en">
+      <h2>Privacy Policy</h2>
+      <p class="date">Effective date: 5 December 2026</p>
+
+      <p>This policy explains how the <strong>Mawaridi ya Sala</strong> app ("the app") handles your
+      information. The app is developed and published by <strong>MegaSoftware Company Limited</strong>,
+      Tanzania ("we", "us").</p>
+
+      <div class="highlight">
+        <strong>In short:</strong> the app does not collect, store on a server, or share any personal
+        information. It works offline, and everything you change stays on your phone.
+      </div>
+
+      <h3>1. Information we collect</h3>
+      <p>We do not collect any personal information. The app has no accounts, sign-up or login, and does
+      not ask for your name, email, phone number, location, photos, contacts or any other identifying
+      information.</p>
+
+      <h3>2. Information stored on your device</h3>
+      <p>To make reading easier, the app saves the following <em>on your device only</em>:</p>
+      <ul>
+        <li>Your chosen theme (light, dark or system)</li>
+        <li>Text size</li>
+        <li>Recently read pages (up to 20)</li>
+        <li>Which prayer reminders are turned on or off</li>
+      </ul>
+      <p>This information is never sent to us or to anyone else. You can clear it at any time from
+      Settings inside the app, or by uninstalling the app.</p>
+
+      <h3>3. Notifications</h3>
+      <p>The app may ask for permission to show notifications so it can remind you of prayer times.
+      These reminders are scheduled by your phone itself, without the internet. The
+      RECEIVE_BOOT_COMPLETED permission is used only to reschedule reminders after the phone restarts.
+      You can turn notifications off at any time in the app or in your phone's settings.</p>
+
+      <h3>4. Internet, ads and third-party services</h3>
+      <ul>
+        <li>The app does not use the internet.</li>
+        <li>It contains no advertising.</li>
+        <li>It uses no analytics, tracking or advertising SDKs.</li>
+        <li>It does not sell or share any information with third parties.</li>
+      </ul>
+
+      <h3>5. Children</h3>
+      <p>The app does not collect information from anyone, including children.</p>
+
+      <h3>6. Security</h3>
+      <p>Because no information leaves your device, none of your data is held on our servers. The
+      security of data stored on your device depends on your device's own protections.</p>
+
+      <h3>7. Changes to this policy</h3>
+      <p>If we change this policy, the new version will be posted on this page with a new effective date.</p>
+
+      <h3>8. Contact us</h3>
+      <p><strong>MegaSoftware Company Limited</strong><br>
+      Tanzania<br>
+      Email: <a href="mailto:divinebreath807@gmail.com">divinebreath807@gmail.com</a><br>
+      Website: <a href="https://megasoftwaretz.vercel.app/">megasoftwaretz.vercel.app</a></p>
+    </section>
+  </main>
+
+  <footer>© 2026 MegaSoftware Company Limited · Tanzania</footer>
+</body>
+</html>
